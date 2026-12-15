@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://service6313-ai.github.io/aclassmarine/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/hero-port-survey.webp</image:loc>
+      <image:title>A-Class Marine Survey Engineers at Deep-Water Port</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/utm-hull-gauging.webp</image:loc>
+      <image:title>Ultrasonic Thickness Measurement (UTM) Ship Hull Gauging</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/irata-rope-access.webp</image:loc>
+      <image:title>IRATA Rope Access Cargo Hold Bulkhead Inspection</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/drydock-structural-audit.webp</image:loc>
+      <image:title>Pre-Dry-Dock Structural Audit and Hull Renovation Supervision</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/riding-squad-welding.webp</image:loc>
+      <image:title>Marine Riding Squad 6G Steel Pipe Welding Underway</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/marine-automation-scada.webp</image:loc>
+      <image:title>Marine Automation PLC HMI SCADA Engine Control Room</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/marine-spares-warehouse.webp</image:loc>
+      <image:title>Marine Engine Cylinder Liners Turbocharger and IMPA Spares</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://service6313-ai.github.io/aclassmarine/assets/images/uwild-underwater-diving.webp</image:loc>
+      <image:title>UWILD Underwater Commercial Diving Propeller and Hull Inspection</image:title>
+    </image:image>
+  </url>
+</urlset>

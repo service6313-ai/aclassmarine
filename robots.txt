@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Search Engines (Global + Russia/CIS Yandex)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+# AI Answer & Search Engines (AIO / GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+Sitemap: https://service6313-ai.github.io/aclassmarine/sitemap.xml

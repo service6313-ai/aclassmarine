@@ -1,0 +1,24 @@
+# A-Class Marine Survey Pvt. Ltd.
+
+> Independent marine surveying, Ultrasonic Thickness Measurement (UTM), Non-Destructive Testing (NDT), IRATA rope access, full-ship renovation & dry-dock supervision, CDC-holding voyage riding squads, marine automation (PLC/HMI/SCADA/IoT), UWILD underwater diving, and 6-digit IMPA/OEM marine spares supply.
+
+- Website: https://service6313-ai.github.io/aclassmarine/
+- Headquarters: Mumbai / JNPT Corridor, India (24/7 Worldwide Mobilization)
+- Operations Desk: operations@aclassmarine.com | info@aclassmarine.com
+- Careers: careers@aclassmarine.com
+- Classification Society Alignment: ABS, BV, CCS, DNV, IRS, KRS, LR, NK, RINA (IACS UR Z17 aligned)
+
+## Core Services
+- Ultrasonic Thickness Measurement (UTM) & NDT: Class, Statutory, CAP/CAS hull gauging, UT/UTFD weld inspection, MPI, LPI, Thermal Imaging, Vibration Analysis, Hatch Sure ultrasonic tightness testing.
+- IRATA Rope Access & Confined Tank Surveys: Cargo hold & ballast tank close-up surveys (CUS), live CCTV, rafting inspections, hydro-blasting, coating inspection, rope-access vessel markings & painting.
+- Pre-Dry-Dock Structural Audits & Full-Ship Renovation: Steel renewal tonnage estimation, dry-dock specifications, staging evaluation, shipyard supervision, full deck/hull/accommodation renovation.
+- Voyage Repair Riding Squads: CDC-holding 6G coded welders, pipe fitters, steel fabricators, and mechanical teams executing repairs while underway.
+- Marine Automation, Electrical & IoT: Cargo control, ballast, tank gauging, alarm & monitoring, BWTS, IG & PMS; PLC/HMI/SCADA (Siemens, Allen-Bradley, Schneider, Omron, Mitsubishi); VFD & motor control; 4-20mA/HART/Modbus/Profibus/Fieldbus calibration; FAT/SAT commissioning; marine IoT dashboards.
+- Marine & Cargo Surveys + Consultancy: Pre-purchase, condition, on-hire/off-hire, draft, bunker quantity (BQS), hull & machinery, damage, warranty surveys; loading/discharge supervision, shortage investigation, accident root cause analysis & P&I claims support.
+- Marine Spares & 6-Digit IMPA/ISSA Stores: Main & auxiliary engine spares, turbocharger overhaul kits, navigational equipment, bronze/steel valves, and urgent berth/anchorage or air-freight delivery.
+- Tier-1 Underwater & Remote Engineering: UWILD in-water diver/ROV hull survey, underwater propeller polishing, drone remote visual inspection (RIT), and 24/7 in-situ shaft/journal machining.
+
+## Priority Global Port & Dockyard Corridors
+- Dubai & Middle East: Drydocks World Dubai, Fujairah Anchorage, Jebel Ali, Port Rashid, Hamriyah/Sharjah, Sohar (Oman), Dammam (Saudi Arabia).
+- Asia & Major Shipyards: Mumbai/JNPT (HQ), Kandla/Mundra, Cochin Shipyard, Visakhapatnam (HSL), Singapore (Tuas/Jurong), Batam, Zhoushan/Shanghai (China), Busan (South Korea).
+- Russia & CIS Belt: Novorossiysk, St. Petersburg, Vladivostok, Nakhodka, Murmansk, Kaliningrad.
